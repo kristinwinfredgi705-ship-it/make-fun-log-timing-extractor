@@ -1,0 +1,1 @@
+import re;print('%.15g'%sum(map(float,re.findall(r'took= *(\d*\.?\d+) *ms',open(0).read()))))
